@@ -243,7 +243,7 @@ export const experience = [
             gl: 'Prácticas: Modelador e Texturizador 3D'
         },
         company: 'コドウハート',
-        location: 'Remoto',
+        location: { es: 'Remoto (Japón)', ca: 'Remot (Japó)', en: 'Remote (Japan)', gl: 'Remoto (Xapón)' },
         description: {
             es: 'Prácticas en remoto, desde agosto de 2026 y en curso, como modelador y texturizador en una desarrolladora japonesa de videojuegos indie, en un juego de terror. Modelado 3D en Maya y texturizado mediante sprites de pixel art creados con Aseprite, con integración de los assets en Unity.',
             ca: 'Pràctiques en remot, des d\'agost de 2026 i en curs, com a modelador i texturitzador en una desenvolupadora japonesa de videojocs indie, en un joc de terror. Modelatge 3D a Maya i texturització mitjançant sprites de pixel art creats amb Aseprite, amb integració dels assets a Unity.',
@@ -251,7 +251,6 @@ export const experience = [
             gl: 'Prácticas en remoto, desde agosto de 2026 e en curso, como modelador e texturizador nunha desenvolvedora xaponesa de videoxogos indie, nun xogo de terror. Modelado 3D en Maya e texturizado mediante sprites de pixel art creados con Aseprite, con integración dos assets en Unity.'
         },
         current: true,
-        tags: ['Maya', 'Aseprite', 'Unity'],
         roles: ['artist_2d_3d', 'game_dev']
     },
     {
@@ -267,7 +266,6 @@ export const experience = [
             gl: 'Control de calidade e playtesting nun título AAA de lanzamento mundial para clientes de alto perfil, grandes compañías cunha traxectoria consolidada na industria, cubrindo smoke testing, regresión, soak testing, golden path, probas destrutivas e de usuario final, cos casos de proba xestionados internamente e as incidencias rexistradas en Jira. Comprobacións específicas sobre sistemas de base de datos e valores económicos mediante follas de cálculo, táboas e fórmulas en Excel para validar as cifras do xogo. Participación en Large User Tests (LUT) a nivel de estudo, ademais de captura, edición e compresión de vídeo de probas (OBS, PS5, HandBrake) baixo estritos estándares de NDA.'
         },
         current: true,
-        tags: ['Jira', 'Excel', 'OBS'],
         roles: ['game_dev', 'artist_2d_3d', 'video_editor']
     },
     {
@@ -340,10 +338,10 @@ export const experience = [
         company: 'Restaurante Bar A Fonte',
         location: 'Armenteira (Pontevedra)',
         description: {
-            es: 'Cargo de cara al público que favorece las habilidades de atención al cliente y de trabajo bajo presión.',
-            ca: 'Càrrec de cara al públic que afavoreix les habilitats d\'atenció al client i de treball sota pressió.',
-            en: 'Customer-facing role that fosters customer service skills and working under pressure.',
-            gl: 'Cargo de cara ao público que favorece as habilidades de atención ao cliente e de traballo baixo presión.'
+            es: 'Cargo de cara al público que favorece las habilidades de atención al cliente y de trabajo bajo presión. Uso habitual de programas de ofimática como Microsoft Word o Microsoft Excel en labores adicionales de oficina.',
+            ca: 'Càrrec de cara al públic que afavoreix les habilitats d\'atenció al client i de treball sota pressió. Ús habitual de programes d\'ofimàtica com Microsoft Word o Microsoft Excel en tasques addicionals d\'oficina.',
+            en: 'Customer-facing role that favours customer service skills and the ability to work under pressure. Regular use of office software such as Microsoft Word or Microsoft Excel for additional office tasks.',
+            gl: 'Cargo de cara ao público que favorece as habilidades de atención ao cliente e de traballo baixo presión. Uso habitual de programas de ofimática como Microsoft Word ou Microsoft Excel en labores adicionais de oficina.'
         },
         roles: []
     },

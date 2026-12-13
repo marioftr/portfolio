@@ -1,30 +1,30 @@
 import { useTranslation } from '../hooks/useTranslation';
 
-const CURRENT_LABEL = { es: 'En curso', ca: 'En curs', gl: 'En curso', en: 'Ongoing' };
+const PRESENT_LABEL = { es: 'presente', ca: 'present', gl: 'presente', en: 'present' };
+
+// La ubicación puede ser un texto único o uno por idioma.
+const localized = (value, language) => (typeof value === 'object' ? value[language] || value.es : value);
 
 function Entry({ item, language }) {
+  const location = localized(item.location, language);
   const desc = item.description[language] || item.description.es;
-  const groups = Array.isArray(desc) ? desc : [{ subtitle: null, location: item.location, text: desc }];
+  const groups = Array.isArray(desc) ? desc : [{ subtitle: null, location, text: desc }];
   const place = item.institution || item.company;
+  const year = item.current ? `${item.year} - ${PRESENT_LABEL[language] || PRESENT_LABEL.es}` : item.year;
 
   return (
     <div className="grid grid-cols-[4.25rem_1fr] sm:grid-cols-[5rem_1fr] items-baseline gap-x-4 sm:gap-x-8 py-7 border-t border-border first:border-t-0">
-      <span className="font-display text-base sm:text-xl text-ink-light leading-snug">{item.year}</span>
+      <span className="font-display text-base sm:text-xl text-ink-light leading-snug">{year}</span>
 
       <div className="flex flex-col gap-3">
         <div className="flex flex-col gap-1">
           <h3 className="font-display text-xl sm:text-2xl font-medium leading-snug">
             {item.title[language] || item.title.es}
-            {item.current && (
-              <span className="ml-3 align-middle inline-block rounded-full border border-primary/50 px-2.5 py-0.5 text-[0.65rem] font-semibold uppercase tracking-[0.12em] text-primary font-sans">
-                {CURRENT_LABEL[language] || CURRENT_LABEL.es}
-              </span>
-            )}
           </h3>
           {place && (
             <p className="text-primary font-semibold text-sm leading-snug">
               {place}
-              {item.location && <span className="text-ink-light font-normal"> — {item.location}</span>}
+              {location && <span className="text-ink-light font-normal"> — {location}</span>}
             </p>
           )}
         </div>
@@ -42,14 +42,6 @@ function Entry({ item, language }) {
             </div>
           ))}
         </div>
-
-        {item.tags?.length > 0 && (
-          <ul className="flex flex-wrap gap-2" aria-label="Tools">
-            {item.tags.map((tag) => (
-              <li key={tag} className="rounded-full border border-border px-2.5 py-0.5 text-xs text-ink-light">{tag}</li>
-            ))}
-          </ul>
-        )}
       </div>
     </div>
   );
