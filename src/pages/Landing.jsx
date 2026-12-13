@@ -102,7 +102,7 @@ export default function Landing() {
             </a>
           ))}
           <a
-            href={language === 'en' ? '/downloads/CV_Mario_Villanueva_en_jul26.pdf' : '/downloads/CV_Mario_Villanueva_es_jul26.pdf'}
+            href={language === 'en' ? '/downloads/CV_Mario_Villanueva_en_dic26.pdf' : '/downloads/CV_Mario_Villanueva_es_dic26.pdf'}
             target="_blank"
             rel="noopener noreferrer"
             className="ml-2 inline-flex items-center gap-1.5 text-sm font-semibold text-ink border-b border-ink/40 hover:border-primary hover:text-primary transition-colors"

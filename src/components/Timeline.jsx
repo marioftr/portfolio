@@ -1,5 +1,7 @@
 import { useTranslation } from '../hooks/useTranslation';
 
+const CURRENT_LABEL = { es: 'En curso', ca: 'En curs', gl: 'En curso', en: 'Ongoing' };
+
 function Entry({ item, language }) {
   const desc = item.description[language] || item.description.es;
   const groups = Array.isArray(desc) ? desc : [{ subtitle: null, location: item.location, text: desc }];
@@ -11,7 +13,14 @@ function Entry({ item, language }) {
 
       <div className="flex flex-col gap-3">
         <div className="flex flex-col gap-1">
-          <h3 className="font-display text-xl sm:text-2xl font-medium leading-snug">{item.title[language] || item.title.es}</h3>
+          <h3 className="font-display text-xl sm:text-2xl font-medium leading-snug">
+            {item.title[language] || item.title.es}
+            {item.current && (
+              <span className="ml-3 align-middle inline-block rounded-full border border-primary/50 px-2.5 py-0.5 text-[0.65rem] font-semibold uppercase tracking-[0.12em] text-primary font-sans">
+                {CURRENT_LABEL[language] || CURRENT_LABEL.es}
+              </span>
+            )}
+          </h3>
           {place && (
             <p className="text-primary font-semibold text-sm leading-snug">
               {place}
@@ -33,6 +42,14 @@ function Entry({ item, language }) {
             </div>
           ))}
         </div>
+
+        {item.tags?.length > 0 && (
+          <ul className="flex flex-wrap gap-2" aria-label="Tools">
+            {item.tags.map((tag) => (
+              <li key={tag} className="rounded-full border border-border px-2.5 py-0.5 text-xs text-ink-light">{tag}</li>
+            ))}
+          </ul>
+        )}
       </div>
     </div>
   );

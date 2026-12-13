@@ -85,7 +85,7 @@ function NavContent({ activeRoleId, activeTab, visibleTabs, language, t, navigat
       <div className="flex-1 min-h-2 lg:min-h-8" />
 
       <a
-        href={language === 'en' ? '/downloads/CV_Mario_Villanueva_en_jul26.pdf' : '/downloads/CV_Mario_Villanueva_es_jul26.pdf'}
+        href={language === 'en' ? '/downloads/CV_Mario_Villanueva_en_dic26.pdf' : '/downloads/CV_Mario_Villanueva_es_dic26.pdf'}
         target="_blank"
         rel="noopener noreferrer"
         className="inline-flex items-center gap-1.5 text-sm max-lg:text-base font-semibold text-ink hover:text-primary transition-colors mb-2 lg:mb-5 w-fit max-lg:min-h-10"
