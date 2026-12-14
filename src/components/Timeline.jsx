@@ -24,7 +24,7 @@ function Entry({ item, language }) {
           {place && (
             <p className="text-primary font-semibold text-sm leading-snug">
               <span lang={item.companyLang}>{place}</span>
-              {item.companyRoman && <span className="text-ink-light font-normal"> {item.companyRoman}</span>}
+              {item.companyRoman && ` (${item.companyRoman})`}
               {location && <span className="text-ink-light font-normal"> — {location}</span>}
             </p>
           )}
