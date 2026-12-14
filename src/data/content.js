@@ -245,10 +245,10 @@ export const experience = [
         company: 'コドウハート',
         location: { es: 'Remoto (Japón)', ca: 'Remot (Japó)', en: 'Remote (Japan)', gl: 'Remoto (Xapón)' },
         description: {
-            es: 'Prácticas en remoto, desde agosto de 2026 y en curso, como modelador y texturizador en una desarrolladora japonesa de videojuegos indie, en un juego de terror. Modelado 3D en Maya y texturizado mediante sprites de pixel art creados con Aseprite, con integración de los assets en Unity.',
-            ca: 'Pràctiques en remot, des d\'agost de 2026 i en curs, com a modelador i texturitzador en una desenvolupadora japonesa de videojocs indie, en un joc de terror. Modelatge 3D a Maya i texturització mitjançant sprites de pixel art creats amb Aseprite, amb integració dels assets a Unity.',
-            en: 'Remote internship, since August 2026 and ongoing, as a modeler and texture artist at a Japanese indie game developer, on a horror game. 3D modeling in Maya and texturing with pixel art sprites made in Aseprite, with assets integrated in Unity.',
-            gl: 'Prácticas en remoto, desde agosto de 2026 e en curso, como modelador e texturizador nunha desenvolvedora xaponesa de videoxogos indie, nun xogo de terror. Modelado 3D en Maya e texturizado mediante sprites de pixel art creados con Aseprite, con integración dos assets en Unity.'
+            es: 'Prácticas como modelador y texturizador en una desarrolladora japonesa de videojuegos indie, en un juego de terror. Modelado 3D en Maya y texturizado mediante sprites de pixel art creados con Aseprite, con integración de los assets en Unity.',
+            ca: 'Pràctiques com a modelador i texturitzador en una desenvolupadora japonesa de videojocs indie, en un joc de terror. Modelatge 3D a Maya i texturització mitjançant sprites de pixel art creats amb Aseprite, amb integració dels assets a Unity.',
+            en: 'Internship as a modeler and texture artist at a Japanese indie game developer, on a horror game. 3D modeling in Maya and texturing with pixel art sprites made in Aseprite, with assets integrated in Unity.',
+            gl: 'Prácticas como modelador e texturizador nunha desenvolvedora xaponesa de videoxogos indie, nun xogo de terror. Modelado 3D en Maya e texturizado mediante sprites de pixel art creados con Aseprite, con integración dos assets en Unity.'
         },
         current: true,
         roles: ['artist_2d_3d', 'game_dev']
