@@ -243,6 +243,8 @@ export const experience = [
             gl: 'Prácticas: Modelador e Texturizador 3D'
         },
         company: 'コドウハート',
+        companyLang: 'ja',
+        companyRoman: 'Kodō Hāto',
         location: { es: 'Remoto (Japón)', ca: 'Remot (Japó)', en: 'Remote (Japan)', gl: 'Remoto (Xapón)' },
         description: {
             es: 'Prácticas como modelador y texturizador en un juego de terror para una desarrolladora japonesa de videojuegos indie. Modelado 3D en Maya, texturizado mediante sprites pixel art creados con Aseprite e integración de los assets en Unity.',

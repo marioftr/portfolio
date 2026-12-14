@@ -23,7 +23,8 @@ function Entry({ item, language }) {
           </h3>
           {place && (
             <p className="text-primary font-semibold text-sm leading-snug">
-              {place}
+              <span lang={item.companyLang}>{place}</span>
+              {item.companyRoman && <span className="text-ink-light font-normal"> {item.companyRoman}</span>}
               {location && <span className="text-ink-light font-normal"> — {location}</span>}
             </p>
           )}
