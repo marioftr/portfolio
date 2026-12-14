@@ -210,3 +210,6 @@ button:not(:disabled) {
 @media (prefers-reduced-motion: reduce) {
   .photo-fade { animation: none; }
 }
+
+/* Texto en japonés: Noto Sans JP (subconjunto cargado desde index.html), a juego con Inter */
+:lang(ja) { font-family: 'Noto Sans JP', var(--font-sans); }
