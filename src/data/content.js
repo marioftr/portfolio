@@ -8,7 +8,7 @@ export const roles = [
 export const socialLinks = [
     {
         name: 'Linktree',
-        url: 'https://linktr.ee/marioftr',
+        url: 'https://linktr.ee/mvillanuevatorres',
         icon: 'link'
     },
     {
